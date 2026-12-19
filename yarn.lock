@@ -4063,10 +4063,10 @@ mongodb-connection-string-url@^7.0.2:
     "@types/whatwg-url" "^13.0.0"
     whatwg-url "^14.1.0"
 
-mongodb@7.10.0:
-  version "7.10.0"
-  resolved "https://registry.yarnpkg.com/mongodb/-/mongodb-7.10.0.tgz#6b0d3b6bfaab320e7e61b3dbd129d848f23064b4"
-  integrity sha512-BQuCo2KC+3iqWKYDJNMX3m/v5brHryW8HFzNLhZ0JVhfAxmAYd9n7bnFrbUj01vhQB6jc3EibillgxioT9ruxw==
+mongodb@7.10.1:
+  version "7.10.1"
+  resolved "https://registry.yarnpkg.com/mongodb/-/mongodb-7.10.1.tgz#b073fb294c8182de221eb94e5bacf4528530326e"
+  integrity sha512-U6YbQgk4cW3Rj0JfCK/aIqIYeJiQufvj4IsLPrNY4jNyBCbxkSkkiv+Jy5sEY6lx1iWSgKAbr2yS2EL1gTWOPg==
   dependencies:
     "@mongodb-js/saslprep" "^1.5.0"
     bson "^7.3.4"
