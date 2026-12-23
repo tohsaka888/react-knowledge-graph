@@ -41,7 +41,7 @@
     "@types/react-dom": "19.3.0",
     "antd": "6.7.4",
     "cors": "^2.8.5",
-    "eslint": "10.16.0",
+    "eslint": "10.17.0",
     "eslint-config-next": "16.5.3",
     "mongodb": "7.10.1",
     "next": "16.5.3",
