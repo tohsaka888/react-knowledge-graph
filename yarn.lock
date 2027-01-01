@@ -19,9 +19,9 @@
     "@rc-component/util" "^1.4.0"
 
 "@ant-design/cssinjs@^2.0.0":
-  version "2.2.0"
-  resolved "https://registry.yarnpkg.com/@ant-design/cssinjs/-/cssinjs-2.2.0.tgz#9b9e61146b47a735c7e23d6d1693e48060810c4f"
-  integrity sha512-bP+zumx/nJQunCX3sWj69G05tUVwLPSFKVjel5OgkFRcWU8ssFjND/HGTBHNIHtRPMCXbu7BVeB7aCK25PG4Hw==
+  version "2.2.1"
+  resolved "https://registry.yarnpkg.com/@ant-design/cssinjs/-/cssinjs-2.2.1.tgz#d571363f7696804e5a60d1b16621581104949393"
+  integrity sha512-DMvdHQA9R0aNu0f5Xu6LZektoEDZD2fRKRhpuspC9Oow0eh8K0GUDIVrQBoUHuUwK3/t6xPiCVvrvUkYRwoIpA==
   dependencies:
     "@babel/runtime" "^7.11.1"
     "@emotion/hash" "^0.8.0"
@@ -1347,15 +1347,7 @@
     is-mobile "^5.0.0"
     react-is "^19.2.7"
 
-"@rc-component/util@^1.14.0":
-  version "1.14.0"
-  resolved "https://registry.yarnpkg.com/@rc-component/util/-/util-1.14.0.tgz#9115a33634e8c25f38bbab2437144baeba2d077c"
-  integrity sha512-qFpkGBCiyN3NNAU+FOnZdcdz7A/rXCg3JdQk+bujUKAExZgRqzf2yy1f4YN63Lwctic5FcK9rgjQ6aWbykqwEw==
-  dependencies:
-    is-mobile "^5.0.0"
-    react-is "^19.2.7"
-
-"@rc-component/util@^1.14.1", "@rc-component/util@^1.4.0":
+"@rc-component/util@^1.14.0", "@rc-component/util@^1.14.1", "@rc-component/util@^1.4.0":
   version "1.14.1"
   resolved "https://registry.yarnpkg.com/@rc-component/util/-/util-1.14.1.tgz#503c2c92a2fd6f0bf6f58a213f0230e035943ebe"
   integrity sha512-pyCKpJ+L2EcNspFpKBG10C1dyMv0w9FzcM+gM3FK4h6/NtMZzdimr5iYDR8ptfp4wJj9lnYHg3OTvLVE1EuTbQ==
